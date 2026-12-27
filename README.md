@@ -19,6 +19,8 @@ Our code is modified so if you already have Python on your computer, it is easie
 file along with the modded .py file. 
 Aydens youtube channel can be found here: https://www.youtube.com/@AydensWorkshop 
 
+------------------------------------------------------------------------
+# Please note that every Raspberry Pi code has only been tested with Thonny and a Raspberry Pi Pico 2W
 ----------------------------------------------------------------------
 
 # A Clock for the Raspberry Pi Pico 2W with the PicoScroll Hat. (pimroni.com/picoscroll)

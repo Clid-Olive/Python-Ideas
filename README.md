@@ -43,3 +43,10 @@ Pressing B shows the weather
 Pressing A and B at the same time dims the pixels to the minimum (Night Mode)
 
 ---------------------------------------------------------------------------------------------------------
+# Raspberry Pi Pico 2W weather script
+
+*Please note that this requires a Pico 2W
+
+*It also requires the 8x8 MAX7219 LED matrix display
+
+This script connects to Wi-Fi and fetches weather data from an API, displaying it on an 8x8 MAX7219 LED matrix. It includes button functionality to refresh the weather display.

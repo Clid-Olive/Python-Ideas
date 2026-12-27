@@ -33,9 +33,13 @@ in the top of the code. There are comments I have added to make this easier. The
 # Buttons
 
 X and Y control brightness
+
 Pressing X and Y at the same time changes between 12 hr time and 24 hr time
+
 Pressing A shows the date
+
 Pressing B shows the weather
+
 Pressing A and B at the same time dims the pixels to the minimum (Night Mode)
 
 ---------------------------------------------------------------------------------------------------------

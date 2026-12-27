@@ -20,3 +20,22 @@ file along with the modded .py file.
 Aydens youtube channel can be found here: https://www.youtube.com/@AydensWorkshop 
 
 ----------------------------------------------------------------------
+
+# A Clock for the Raspberry Pi Pico 2W with the PicoScroll Hat. (pimroni.com/picoscroll)
+*This works only with the Pico 2W and Pico W, as it requires WiFi.
+
+If you download this file, you need to have python installed so you can edit it. Enter your Timezone, Wifi Password, SSID, etc.
+
+*The file is called raspberrypiclock.py
+
+in the top of the code. There are comments I have added to make this easier. There is also customization options in the code that are easily changeable and marked with comments.
+
+# Buttons
+
+X and Y control brightness
+Pressing X and Y at the same time changes between 12 hr time and 24 hr time
+Pressing A shows the date
+Pressing B shows the weather
+Pressing A and B at the same time dims the pixels to the minimum (Night Mode)
+
+---------------------------------------------------------------------------------------------------------

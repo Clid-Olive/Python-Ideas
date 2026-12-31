@@ -1,7 +1,7 @@
 # Python-Ideas
 # A compilation of our random Python scripts and ideas.
-(Please note that most of our code only functions properly in Sublime Text.)
-# ----------------------------------------------------------------------
+(Please note that most of our code only functions properly in Sublime Text on a Mac.)
+--------------------------------------------------------------
 
 # Chat app using pusher (Python):
 

@@ -44,7 +44,7 @@ Pressing B shows the weather
 
 Pressing A and B at the same time dims the pixels to the minimum (Night Mode)
 
-# ---------------------------------------------------------------------------------------------------------
+# ----------------------------------------------------------------------
 # Raspberry Pi Pico 2W weather script
 
 *Please note that this requires a Pico 2W

@@ -52,3 +52,6 @@ Pressing A and B at the same time dims the pixels to the minimum (Night Mode)
 *It also requires the 8x8 MAX7219 LED matrix display
 
 This script connects to Wi-Fi and fetches weather data from an API, displaying it on an 8x8 MAX7219 LED matrix. It includes button functionality to refresh the weather display.
+# ----------------------------------------------------------------------
+# Catting.py is basically a desktop tamagotchi
+# ----------------------------------------------------------------------
